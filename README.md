@@ -27,7 +27,7 @@
 ## 📫 Connect With Me
 
 * LinkedIn : www.linkedin.com/in/jannath75
-* Email : jannathazm2022@gmail.com
+
 
 
 <!--
